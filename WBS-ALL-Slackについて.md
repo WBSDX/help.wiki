@@ -6,6 +6,7 @@ WBS-ALL Slack Workspace（以下WBS Slack）は、WBSに関連する教員、学
 
 ## Slackの基本操作
 公式マニュアルをご参照ください。どうしてもわからない事はDX委員会にお問い合わせください。
+
 https://slack.com/intl/ja-jp/help/categories/360000049043
 
 ## チャンネルの概要
