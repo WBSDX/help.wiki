@@ -3,10 +3,11 @@ Welcome to WBS. This page is for the orientation event on September 22. Contents
 if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
 # Link to important pages
-### Time table
-### Resources for WBS
-### Support
+### Time table for the event
 
+### Tech Support desk for the event
+If you are not tech person, don't worry! We will have IT support desk on Sep 22nd.(Also on 18th(based on requests). Details will be posted on here.
+* Zoom link for the session
 
 # Basic manual for Tools
 ### Waseda Moodle
@@ -15,9 +16,12 @@ https://www.waseda.jp/navi/e/wsdmoodle/index.html
 ## Zoom
 We will use Zoom for online lectures. If you haven't used it before, please take a look at following getting started guide.
 * [Zoom support page](https://support.zoom.us/hc/en-us/categories/200101697-Getting-Started)
+To participate events and lectures,following you must know how to operate following actions.
+* How to mute/unmute your audio/video
+* How to operate screen sharing
+* How to join break out rooms
 * How to change name during meeting
 * How to raise hand during meeting
-* 他によく使う機能について 
 
 ## Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
