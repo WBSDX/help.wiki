@@ -16,6 +16,7 @@ https://www.waseda.jp/navi/e/wsdmoodle/index.html
 ### Zoom
 We will use Zoom for online lectures. If you haven't used it before, please take a look at following getting started guide.
 * [Zoom support page](https://support.zoom.us/hc/en-us/categories/200101697-Getting-Started)
+
 To participate events and lectures,following you must know how to operate following actions.
 * How to mute/unmute your audio/video
 * How to operate screen sharing
