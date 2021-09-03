@@ -27,7 +27,7 @@ To participate events and lectures,following you must know how to operate follow
 ### Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
 * https://slack.com/intl/ja-jp/help/categories/360000049043-Getting-started
-* Link to WBS Slack will be announced after an invitation about Waseda ID(9/15).
+* Link to WBS Slack will be announced after Waseda ID is provided(Sep. 15th).
 * WBS slackへのURL(TBD)
 
 ### HBS
