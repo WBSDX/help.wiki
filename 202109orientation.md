@@ -2,18 +2,18 @@
 Welcome to WBS. This page is for the orientation event on September 22. Contents will be updated until the event day.
 if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
-# Link to important pages
+## Link to important pages
 ### Time table for the event
 
 ### Tech Support desk for the event
 If you are not tech person, don't worry! We will have IT support desk on Sep 22nd.(Also on 18th(based on requests). Details will be posted on here.
 * Zoom link for the session
 
-# Basic manual for Tools
+## Basic manual for Tools
 ### Waseda Moodle
 https://www.waseda.jp/navi/e/wsdmoodle/index.html
 
-## Zoom
+### Zoom
 We will use Zoom for online lectures. If you haven't used it before, please take a look at following getting started guide.
 * [Zoom support page](https://support.zoom.us/hc/en-us/categories/200101697-Getting-Started)
 To participate events and lectures,following you must know how to operate following actions.
@@ -23,20 +23,20 @@ To participate events and lectures,following you must know how to operate follow
 * How to change name during meeting
 * How to raise hand during meeting
 
-## Slack
+### Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
 * https://slack.com/intl/ja-jp/help/categories/360000049043-Getting-started
 Link to WBS slack will be announced after Waseda ID.
 * WBS slackへのURL(TBD)
 
-## HBS
+### HBS
 
-## miro
+### miro
 miro is whiteboard service for the Web and iOS/Android. Please take a look at 
 * [Miro Academy](https://academy.miro.com/courses/getting-started-with-miro)
     * How to use miro in basic level
 * Education
 
-## Social event 
+## Social event on Sep 22
 We will use Evntc for social event
 * Access URL (TBD)
