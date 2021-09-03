@@ -6,7 +6,7 @@ if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change
 ### Time table for the event
 
 ### Tech Support desk for the event
-If you are not tech person, don't worry! We will have IT support desk on Sep 22nd.(Also on 18th(based on requests). Details will be posted on here.
+If you are not tech person, don't worry! We will have IT support desk on Sep. 22nd.(Also on 18th(based on requests). Details will be posted on here.
 * Zoom link for the session
 
 ## Basic manual for Tools
@@ -38,6 +38,6 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at
     * How to use miro in basic level
 * Education
 
-## Social event on Sep 22
+## Social event on Sep. 22nd
 We will use Evntc for social event
 * Access URL (TBD)
