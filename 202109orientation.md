@@ -17,12 +17,7 @@ Date & Time: September 22,  9:30 – 18:15 JST, @ZOOM
 
 ### Tech Support desk for the event
 If you are not tech person, don't worry! We will have IT support desk on Sep. 22nd.(Also on 18th(based on requests). Details will be posted on here.
-* Zoom link for the session
 
-　https://zoom.us/j/94855013902?pwd=Rm1SNDlQa1loYk1JQ2dQTi9kSkRrQT09
-
-　Meeting ID: 948 5501 3902
-　Passcode: 765118
 
 ## Basic manual for Tools
 ### Waseda Moodle
