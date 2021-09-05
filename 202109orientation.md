@@ -5,16 +5,23 @@ if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change
 ## Link to important pages
 ### Time table for the event
 Date & Time: September 22,  9:30 – 18:15 JST, @ZOOM
+
 9:30 - 11:30 Help Desk (attendance optional)
+
 13:00 - 14:15 Introductory Session (attendance required)
+
 14:30 - 17:00 Workshop (attendance required)
+
 17:00 - 18:00 How I leveraged WBS? (attendance required)
+
 18:00 - 18:15 Wrap-up (attendance required)
+
 18:15 - Social Gathering online (attendance optional)
 
 ### Tech Support desk for the event
 If you are not tech person, don't worry! We will have IT support desk on Sep. 22nd.(Also on 18th(based on requests). Details will be posted on here.
 * Zoom link for the session
+
 　https://zoom.us/j/94855013902?pwd=Rm1SNDlQa1loYk1JQ2dQTi9kSkRrQT09
 
 　Meeting ID: 948 5501 3902
