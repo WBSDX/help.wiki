@@ -46,7 +46,8 @@ We will use slak for chat during the event. It has more function comparing with 
 miro is whiteboard service for the Web and iOS/Android. Please take a look at 
 * [Miro Academy](https://academy.miro.com/courses/getting-started-with-miro)
     * How to use miro in basic level
-* Education
+* Education account()
+    * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
 
 ## Social event on Sep. 22nd
 We will use Evntc for social event
