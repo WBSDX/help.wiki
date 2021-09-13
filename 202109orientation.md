@@ -2,7 +2,12 @@
 Welcome to WBS. This page is for the orientation event on September 22. Contents will be updated until the event day.
 if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
-## Link to important pages
+## What you need to do before the day
+1. Create Zoom/Slack/Miro accounts with your waseda email address
+2. Create HBS accounts and download case material
+3. Create self introduction on Miro
+4. Optional, if you are planning to join the social event after the orientation, take a look at [Social event](https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation)
+
 ### Time table for the event
 Date & Time: September 22,  9:30 – 18:15 JST, @ZOOM
 
@@ -21,25 +26,26 @@ If you are not tech person, don't worry! We will have IT support desk on Sep. 22
 
 ## Basic manual for Tools
 ### Waseda Moodle
+* [Waseda Moodle Users Guide]
+    * https://www.waseda.jp/navi/e/wsdmoodle/index.html
 
-[Waseda Moodle Users Guide]
-
-https://www.waseda.jp/navi/e/wsdmoodle/index.html
-
-[Waseda Moodle Manual]
-
-https://wnpspt.waseda.jp/student_en/wsdmoodle/
+* [Waseda Moodle Manual]
+    * https://wnpspt.waseda.jp/student_en/wsdmoodle/
 
 ### Zoom
 We will use Zoom for online lectures. If you haven't used it before, please take a look at following getting started guide.
 * [Zoom support page](https://support.zoom.us/hc/en-us/categories/200101697-Getting-Started)
-
 To participate events and lectures,following you must know how to operate following actions.
+* Switch Zoom accounts(WBS and other)
 * How to mute/unmute your audio/video
 * How to operate screen sharing
 * How to join break out rooms
 * How to change name during meeting
 * How to raise hand during meeting
+
+**USE ZOOM ACCOUNT WITH WBS EMAIL ADRESS**
+Some of professors restrict access to their zoom meeting by email. They also take attendance automatically using zoom's function. Therefore, students must use their waseda email address for zoom account.
+
 
 ### Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
@@ -60,6 +66,7 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at
     * How to use miro in basic level
 * Education account()
     * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
+* Create your self introduction board at the event page(Link will be provided after Sep 15th)
 
 ## Social event on Sep. 22nd
 We will use Evntc for social event. Details will be announced on separate page.
