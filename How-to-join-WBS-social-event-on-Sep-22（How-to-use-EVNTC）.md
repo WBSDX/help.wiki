@@ -1,3 +1,11 @@
+# About Social event
+Detail will be announced soon.
+
+Social event is designed by WBS students and DX committee. It is to extend your social network in WBS and a good chance to talk with existing WBS students and faculty members in casual conversation. 
+
+# Date and Time
+Sep. 22 at 6PM-7PM(After WBS orientation)
+
 # Registering and Joining a WBS social event on Evntc
 Social event will use Evntc which is a web based videoconferencing system for social networking. To use the system
 * [Evntc_Registering-joining-live-event.pdf](https://github.com/WBSDX/help/files/7150780/Evntc_Registering-joining-live-event.pdf)
