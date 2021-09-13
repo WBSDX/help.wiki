@@ -21,9 +21,13 @@ If you are not tech person, don't worry! We will have IT support desk on Sep. 22
 
 ## Basic manual for Tools
 ### Waseda Moodle
+
 [Waseda Moodle Users Guide]
+
 https://www.waseda.jp/navi/e/wsdmoodle/index.html
+
 [Waseda Moodle Manual]
+
 https://wnpspt.waseda.jp/student_en/wsdmoodle/
 
 ### Zoom
