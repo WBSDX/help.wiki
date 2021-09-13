@@ -38,6 +38,7 @@ To participate events and lectures,following you must know how to operate follow
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
 * https://slack.com/intl/ja-jp/help/categories/360000049043-Getting-started
 * Link to WBS Slack **will be announced after Waseda ID is provided(Sep. 15th)**.
+* After you have participated in the Academic Orientation on Sep.15th, please log in to "MyWaseda" (portal site) and obtain Waseda e-mail account. You will be asked to join Slack with your Waseda e-mail account.
 
 ### Accessing to HBS course material
 1. Create your account on HBS
