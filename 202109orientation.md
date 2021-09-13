@@ -40,7 +40,11 @@ We will use slak for chat during the event. It has more function comparing with 
 * Link to WBS Slack will be announced after Waseda ID is provided(Sep. 15th).
 * WBS slackへのURL(TBD)
 
-### HBS
+### Accessing to HBS course material
+1. Create your account on HBS
+    * [How to create account]([Students - Accessing a CP.pdf](https://github.com/WBSDX/help/files/7150754/Students.-.Accessing.a.CP.pdf))
+    * [Course URL](https://hbsp.harvard.edu/import/861930)
+2．Download and read **Learning by the Case Method** before the orientation.
 
 ### miro
 miro is whiteboard service for the Web and iOS/Android. Please take a look at 
