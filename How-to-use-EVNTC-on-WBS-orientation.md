@@ -6,7 +6,10 @@ Social event will use Evntc which is a web based videoconferencing system for so
 Event name is WBS social.  
 https://evntc.co/event-detail/3a9510f2-3930-42ab-9ccb-4529fcbe8f1a is a direct link to the Event
 
-# About social networking
+# About social networking event
+Purpose of this session is not only listening lectures, but also talk to others during the orientation to extend social network. During the event, you will have chance to have short conversations with several people. Please enjoy conversation with other WBS students or faculty/staff members to make your WBS life more interesting. 
+
+## Time table
 ## About Group
 ## About Question
 # Problem report and support
