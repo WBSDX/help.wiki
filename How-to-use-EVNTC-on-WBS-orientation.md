@@ -3,5 +3,11 @@ Social event will use Evntc which is a web based videoconferencing system for so
 * [Evntc_Registering-joining-live-event.pdf](https://github.com/WBSDX/help/files/7150780/Evntc_Registering-joining-live-event.pdf)
 
 # How to find WBS event on Evntc
-Event name is WBS social.  https://evntc.co/event-detail/3a9510f2-3930-42ab-9ccb-4529fcbe8f1a is a direct link to the Event
+Event name is WBS social.  
+https://evntc.co/event-detail/3a9510f2-3930-42ab-9ccb-4529fcbe8f1a is a direct link to the Event
 
+# About social networking
+## About Group
+## About Question
+# Problem report and support
+Contact support staff at slack.
