@@ -53,5 +53,5 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at
     * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
 
 ## Social event on Sep. 22nd
-We will use Evntc for social event
+We will use Evntc for social event. Details will be announced on separate page.
 * https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation
