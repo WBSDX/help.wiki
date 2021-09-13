@@ -37,8 +37,7 @@ To participate events and lectures,following you must know how to operate follow
 ### Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
 * https://slack.com/intl/ja-jp/help/categories/360000049043-Getting-started
-* Link to WBS Slack will be announced after Waseda ID is provided(Sep. 15th).
-* WBS slackへのURL(TBD)
+* Link to WBS Slack **will be announced after Waseda ID is provided(Sep. 15th)**.
 
 ### Accessing to HBS course material
 1. Create your account on HBS
@@ -55,4 +54,4 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at
 
 ## Social event on Sep. 22nd
 We will use Evntc for social event
-* Access URL (TBD)
+* https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation
