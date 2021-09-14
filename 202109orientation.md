@@ -40,11 +40,11 @@ We will use Zoom for online lectures. If you haven't used it before, please take
 * [Zoom support page](https://support.zoom.us/hc/en-us/categories/200101697-Getting-Started)
 To participate events and lectures,following you must know how to operate following actions.
 * [Switch Zoom accounts(WBS and other)](https://support.zoom.us/hc/en-us/articles/201362383-Signing-out-and-switching-between-accounts)
-* How to mute/unmute your audio/video
+* [How to mute/unmute your audio/video](https://support.zoom.us/hc/en-us/articles/200941109-Participant-controls-in-a-meeting)
 * [How to operate screen sharing](https://support.zoom.us/hc/en-us/articles/201362153)
 * [How to join break out rooms](https://support.zoom.us/hc/en-us/articles/115005769646-Participating-in-breakout-rooms)
-* How to change name during meeting
-* How to raise hand during meeting
+* [How to change name during meeting](https://support.zoom.us/hc/en-us/articles/200941109-Participant-controls-in-a-meeting)
+* [How to raise hand during meeting](https://support.zoom.us/hc/en-us/articles/115001286183)
 
 **USE ZOOM ACCOUNT WITH WBS EMAIL ADRESS**
 Some of professors restrict access to their zoom meeting by email. They also take attendance automatically using zoom's function. Therefore, students must use their waseda email address for zoom account.
