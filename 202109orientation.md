@@ -73,4 +73,4 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at
 
 ## Social event on Sep. 22nd
 We will use Evntc for social event. Details will be announced on separate page.
-* https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation
+* https://github.com/WBSDX/help/wiki/How-to-join-WBS-social-event-on-Sep-22%EF%BC%88How-to-use-EVNTC%EF%BC%89
