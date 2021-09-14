@@ -39,8 +39,8 @@ If you are not tech person, don't worry! We will have IT support desk on Sep. 22
 We will use Zoom for online lectures. If you haven't used it before, please take a look at following getting started guide.
 * [Zoom support page](https://support.zoom.us/hc/en-us/categories/200101697-Getting-Started)
 To participate events and lectures,following you must know how to operate following actions.
+* [Participant controls in a meeting](https://support.zoom.us/hc/en-us/articles/200941109-Participant-controls-in-a-meeting)
 * [Switch Zoom accounts(WBS and other)](https://support.zoom.us/hc/en-us/articles/201362383-Signing-out-and-switching-between-accounts)
-* [How to mute/unmute your audio/video](https://support.zoom.us/hc/en-us/articles/200941109-Participant-controls-in-a-meeting)
 * [How to operate screen sharing](https://support.zoom.us/hc/en-us/articles/201362153)
 * [How to join break out rooms](https://support.zoom.us/hc/en-us/articles/115005769646-Participating-in-breakout-rooms)
 * [How to change name during meeting](https://support.zoom.us/hc/en-us/articles/200941109-Participant-controls-in-a-meeting)
