@@ -1,4 +1,3 @@
-# New students orientation on September 2021
 Welcome to WBS. This page is for the orientation event on September 22. Contents will be updated until the event day. 
 if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
