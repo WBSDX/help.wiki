@@ -2,6 +2,9 @@
 Welcome to WBS. This page is for the orientation event on September 22. Contents will be updated until the event day. 
 if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
+### Welcome Message (from DX committee members)[1'52]
+https://youtu.be/x3oIInLoa48
+
 ## What you need to do before the day
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
