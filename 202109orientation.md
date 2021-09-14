@@ -2,7 +2,7 @@
 Welcome to WBS. This page is for the orientation event on September 22. Contents will be updated until the event day. 
 if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
-### **Welcome Message (from DX committee members)**[1'53]
+### [NEW]**Welcome Message (from DX committee members)**[1'53]
 **https://youtu.be/x3oIInLoa48**
 
 ## What you need to do before the day
