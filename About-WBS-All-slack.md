@@ -1,36 +1,35 @@
 ## About
-WBS-ALL Slack Workspace（以下WBS Slack）は、WBSに関連する教員、学生、職員、卒業生のコミュニケーション円滑化を目指しDX委員会によって実験的に運用されています。
+WBS-ALL Slack Workspace（WBS Slack) is a experiment service for WBS related faculty,students, and staff by the DX committee.
 
-## お願い
-必ず、大学から提供されるメールアドレス（早稲田メール）のメールアドレスを使って登録してください。他のメールアドレスを利用している場合管理上の都合により予告なくアカウントを削除されることがあります。
+## IMPORTANT
+Use waseda email address. If you are using your private email address for your account, it is very hard for us to identify you. To avoid deleting your account without notice by admin staff, **USE Waseda email**
 
-## Slackの基本操作
-公式マニュアルをご参照ください。どうしてもわからない事はDX委員会にお問い合わせください。
-
+## Basic operation
+Read slack's official manual first. 
 https://slack.com/intl/ja-jp/help/categories/360000049043
 
-## チャンネルの概要
-現在以下のように運用されています。
+## Overview of the slack channel
 
 |チャンネル名|内容|
 | ------------- | ------------- |
-|#general|全員参加のオフィシャル情報チャンネル（書き込み制限あり）|
-|#random|全員参加の雑談チャンネル|
-|#help-desk|DX委員会によるオンライン授業とDXに関するヘルプデスク|
+|#general|Official announcement by office and faculty（admin only）|
+|#random|free talk with everyone|
+|#help-desk|Help desk about tools by DX committee|
 
-## 無償プランの制約
-WBS Slackは、無償プランで運用されています。保存できるメッセージ、添付ファイルのサイズに制約があります。アクセスできなくなった古いログをどうしても見たいといったリクエストにお答えすることはできないので予めご了承ください。
+## Limitation of free plan
+WBS Slack is currently using free version. Therefore, messages and attached files exceed limits will be deleted. We are not able to make it back.
 
-## オープンチャンネルとプライベートチャンネル
-オープンチャンネルは、チャンネル一覧に表示されWBS Slackを利用するすべての利用者が自由に参加することができるチャンネルです。
+## Open and Private channels
+Open channel is open for everyone and listed on channel list. 
 
-プライベートチャンネルは、チャンネルを作成したオーナーが許可した利用者だけが参加可能なクローズドなチャンネルとなります。他の人に見られたくない会話は、個人間のDMもしくはプライベートチャンネル上でおこなってください。
+If you need private space for conversation, make private channel or use DM(Direct Message).
 
-## オンライン授業/ハイフレックス授業における活用方法
-オンライン授業やハイフレックス授業単位で[チャンネルを作成](https://slack.com/intl/ja-jp/help/articles/201402297-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)していただくと、授業中に以下のような活用方法があります。
+## Use cases for online/hybrid lectures
+ 
+Create [channel](https://slack.com/intl/ja-jp/help/articles/201402297-%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)for your lecture. Here are the possible use cases.
+* Q&A and discussion during/outside of the lecture
+* distribute files
+* Announcement in case of trouble happning on Zoom
 
-* 授業中の質問やディスカッション
-* ファイルの配布
-
-## 困ったときは
-WBS Slack上でのトラブル、サポートの依頼は#help-deskでご相談ください。もしくは @kudodo へのDMでも構いません。
+## Help/support
+Ask us at #help-desk
