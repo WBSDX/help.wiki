@@ -4,6 +4,7 @@ if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change
 
 ## **Welcome Message (from DX committee members)**[1'53]
 Welcome message from DX committee members, who is coordinating the event. See you soon.
+
 **https://youtu.be/x3oIInLoa48**
 
 ## What you need to do before the day
