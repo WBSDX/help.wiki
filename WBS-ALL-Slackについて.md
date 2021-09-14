@@ -1,3 +1,4 @@
+[English](https://github.com/WBSDX/help/wiki/About-WBS-All-slack)
 ## About
 WBS-ALL Slack Workspace（以下WBS Slack）は、WBSに関連する教員、学生、職員、卒業生のコミュニケーション円滑化を目指しDX委員会によって実験的に運用されています。
 
