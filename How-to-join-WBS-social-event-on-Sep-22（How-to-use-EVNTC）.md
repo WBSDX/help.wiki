@@ -6,7 +6,7 @@ Social event is designed by WBS students and DX committee. It is to extend your 
 ## Date and Time
 Sep. 22 at 6PM-7PM(After WBS orientation)
 
-# Registering and Joining a WBS social event on Evntc
+# Registering and Joining the WBS social event on Evntc
 Social event will use Evntc which is a web based videoconferencing system for social networking. To use the system
 * [Evntc_Registering-joining-live-event.pdf](https://github.com/WBSDX/help/files/7150780/Evntc_Registering-joining-live-event.pdf)
 
