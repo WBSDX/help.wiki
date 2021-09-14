@@ -80,10 +80,10 @@ See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more inf
 2．Download and read **Learning by the Case Method** before the orientation.
 
 ### miro
-miro is whiteboard service for the Web and iOS/Android. Please take a look at 
+miro is whiteboard service for the Web and iOS/Android. Please take a look at following manual and create your account. Then apply for education offer. 
 * [Miro Academy](https://academy.miro.com/courses/getting-started-with-miro)
     * How to use miro in basic level
-* Education account()
+* Education offer
     * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
 * Create your self introduction board at the event page(Link will be provided after Sep 15th)
 
