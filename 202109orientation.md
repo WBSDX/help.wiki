@@ -7,6 +7,8 @@ Welcome message from DX committee members, who is coordinating the event. See yo
 
 **https://youtu.be/x3oIInLoa48**
 
+***
+
 ## What you need to do before the day
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
@@ -25,12 +27,21 @@ Date & Time: September 22,  9:30 – 18:15 JST, @ZOOM
 |18:00 - 18:15| Wrap-up (attendance required)|
 |18:15 - |Social Gathering online (attendance optional)|
 
+### Social event on Sep. 22nd
+We will use Evntc for social event. Details will be announced on separate page.
+* https://github.com/WBSDX/help/wiki/How-to-join-WBS-social-event-on-Sep-22%EF%BC%88How-to-use-EVNTC%EF%BC%89
+
+
+
 ### Tech Support desk for the event
 If you are not tech person, don't worry! We will have IT support desk on Sep. 22nd.(Also on 18th(based on requests). Details will be posted on here.
 
+***
 
 ## Basic manual for Tools
 ### Waseda Moodle
+Waseda moodle is used for lectures. Please take a look at users guide before the lecture starts.
+
 * [Waseda Moodle Users Guide]
     * https://www.waseda.jp/navi/e/wsdmoodle/index.html
 
@@ -73,6 +84,3 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at
     * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
 * Create your self introduction board at the event page(Link will be provided after Sep 15th)
 
-## Social event on Sep. 22nd
-We will use Evntc for social event. Details will be announced on separate page.
-* https://github.com/WBSDX/help/wiki/How-to-join-WBS-social-event-on-Sep-22%EF%BC%88How-to-use-EVNTC%EF%BC%89
