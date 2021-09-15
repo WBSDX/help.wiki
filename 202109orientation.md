@@ -9,6 +9,7 @@ Welcome message from DX committee members, who is coordinating the event. See yo
 ***
 
 ## What you need to do before the day
+0. Set up your Waseda email.([(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
 3. Create self introduction on Miro
