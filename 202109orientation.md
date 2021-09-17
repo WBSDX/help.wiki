@@ -66,6 +66,13 @@ To participate events and lectures,following you must know how to operate follow
 **USE ZOOM ACCOUNT WITH WBS EMAIL ADRESS**
 Some of professors restrict access to their zoom meeting by email. They also take attendance automatically using zoom's function. Therefore, students must use their waseda email address for zoom account.
 
+### How to make your online class effective
+
+WBS DX Orientation 01 - The Effectiveness of Online Classes
+https://www.youtube.com/watch?v=dEgfmNyD3Fs
+
+WBS DX Orientation 02 - Video on During Online Class
+https://www.youtube.com/watch?v=QC_8-O6jnso
 
 ### Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
