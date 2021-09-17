@@ -12,7 +12,7 @@ Welcome message from DX committee members, who is coordinating the event. See yo
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
-3. Create self introduction on Miro(([link](https://miro.com/app/board/o9J_lxRDnkQ=/)))
+3. Create self introduction on Miro(([link](https://miro.com/app/board/o9J_lxRDnkQ=/)password: wbs20210922))
 4. Optional, if you are planning to join the social event after the orientation, take a look at [Social event](https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation)
 
 ### Time table for the event
@@ -86,5 +86,5 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at fo
     * How to use miro in basic level
 * Education offer
     * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
-* Create your self introduction board at the event page([link](https://miro.com/app/board/o9J_lxRDnkQ=/))
+* Create your self introduction board at the event page([link](https://miro.com/app/board/o9J_lxRDnkQ=/) password: wbs20210922)
 
