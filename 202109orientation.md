@@ -8,7 +8,7 @@ Before asking questions, see [FAQ](https://github.com/WBSDX/help/wiki/Q&A(202109
 ### Welcome message
 Short messages from DX committee members, who is coordinating the event.
 
-**https://youtu.be/x3oIInLoa48**
+* **https://youtu.be/x3oIInLoa48**
 
 ### How to make your online class effective(New Way of Learning in COVID-19 Era)
 Important things to know before joining the online classes by Prof. Maki. This is also important to make his orientation effective.
