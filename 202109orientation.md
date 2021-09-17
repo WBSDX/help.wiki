@@ -3,10 +3,20 @@ if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change
 
 Before asking questions, see [FAQ](https://github.com/WBSDX/help/wiki/Q&A(20210922))
 
-## **Welcome Message (from DX committee members)**[1'53]
-Welcome message from DX committee members, who is coordinating the event. See you soon.
+## **Message from DX committee members**
 
+### Welcome message
+Short messages from DX committee members, who is coordinating the event.
 **https://youtu.be/x3oIInLoa48**
+
+### How to make your online class effective
+Important things things to know before joining the online classes. 
+
+WBS DX Orientation 01 - The Effectiveness of Online Classes
+https://www.youtube.com/watch?v=dEgfmNyD3Fs
+
+WBS DX Orientation 02 - Video on During Online Class
+https://www.youtube.com/watch?v=QC_8-O6jnso
 
 ***
 
@@ -16,6 +26,8 @@ Welcome message from DX committee members, who is coordinating the event. See yo
 2. Create HBS accounts and download case material
 3. Create self introduction on Miro([link](https://miro.com/app/board/o9J_lxRDnkQ=/) password: wbs20210922)
 4. Optional, if you are planning to join the social event after the orientation, take a look at [Social event](https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation)
+
+***
 
 ### Time table for the event
 Date & Time: September 22,  9:30 – 18:15 JST, @ZOOM
@@ -66,13 +78,7 @@ To participate events and lectures,following you must know how to operate follow
 **USE ZOOM ACCOUNT WITH WBS EMAIL ADRESS**
 Some of professors restrict access to their zoom meeting by email. They also take attendance automatically using zoom's function. Therefore, students must use their waseda email address for zoom account.
 
-### How to make your online class effective
 
-WBS DX Orientation 01 - The Effectiveness of Online Classes
-https://www.youtube.com/watch?v=dEgfmNyD3Fs
-
-WBS DX Orientation 02 - Video on During Online Class
-https://www.youtube.com/watch?v=QC_8-O6jnso
 
 ### Slack
 We will use slak for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
