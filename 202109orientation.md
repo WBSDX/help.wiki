@@ -11,7 +11,7 @@ Short messages from DX committee members, who is coordinating the event.
 * **https://youtu.be/x3oIInLoa48**
 
 ### How to make your online class effective(New Way of Learning in COVID-19 Era)
-Important things to know before joining the online classes by Prof. Maki. This is also important to make his orientation effective.
+Important things to know before joining the online classes by Prof. Maki. These ideas are also important to make this orientation effective. Please watch this before the orientation and make yourself ready for it!
 
 * WBS DX Orientation 01 - The Effectiveness of Online Classes
     * https://www.youtube.com/watch?v=dEgfmNyD3Fs
