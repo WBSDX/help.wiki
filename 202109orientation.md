@@ -12,7 +12,7 @@ Welcome message from DX committee members, who is coordinating the event. See yo
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
-3. Create self introduction on Miro(([link](https://miro.com/app/board/o9J_lxRDnkQ=/)password: wbs20210922))
+3. Create self introduction on Miro([link](https://miro.com/app/board/o9J_lxRDnkQ=/) password: wbs20210922)
 4. Optional, if you are planning to join the social event after the orientation, take a look at [Social event](https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation)
 
 ### Time table for the event
