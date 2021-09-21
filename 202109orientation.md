@@ -42,7 +42,7 @@ Passcode:765118
 
 | time | contents |
 | ------------- | ------------- |
-|9:30 - 11:30 | Help Desk (attendance optional)|
+|9:30 - 11:30 | [help desk](https://github.com/WBSDX/help/wiki/202109orientation#tech-help-desk-for-the-event) (attendance optional)|
 |13:00 - 14:15| Introductory Session (attendance required)|
 |14:30 - 17:00| Workshop (attendance required)|
 |17:00 - 18:00| How I leveraged WBS? (attendance required)|
