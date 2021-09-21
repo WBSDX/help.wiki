@@ -32,11 +32,11 @@ Important things to know before joining the online classes by Prof. Maki. These 
 ### Time table for the event
 Date & Time: September 22,  9:30 – 18:15 JST, @ZOOM
 
-Zoom link: https://zoom.us/j/91384999834?pwd=YTZLakdySVJ2SU9FOWM5TmNwckdwQT09
+Zoom link: https://zoom.us/j/94855013902?pwd=Rm1SNDlQa1loYk1JQ2dQTi9kSkRrQT09
 
-Meeting ID: 913 8499 9834
+Meeting ID: 948 5501 3902
 
-Passcode:132535
+Passcode:765118
 
 | time | contents |
 | ------------- | ------------- |
