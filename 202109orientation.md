@@ -60,6 +60,10 @@ If you are not tech person, don't worry!
 
 We will have IT help desk on Sep. 22nd.(Also on 18th(based on requests). To join the session, please contact us at [help-desk](https://wbs-all.slack.com/archives/C01S4HJFCSU) on WBS Slack. Details will be posted on here. If you have problem accessing slack,contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
+> https://zoom.us/j/99949508635?pwd=dHRLL1VmeThrSXh6RWhVQlM0VGJjdz09
+> meeting ID: 999 4950 8635
+> pass code: 329406
+
 ***
 
 ## Basic manual for Tools
