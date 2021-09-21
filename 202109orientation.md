@@ -38,6 +38,8 @@ Meeting ID: 948 5501 3902
 
 Passcode:765118
 
+**This zoom link above was also e-mailed to our new students' Waseda e-mail account on Sep.21.
+
 | time | contents |
 | ------------- | ------------- |
 |9:30 - 11:30 | Help Desk (attendance optional)|
