@@ -99,6 +99,8 @@ We will use slak for chat during the event. It has more function comparing with 
 * Link to WBS Slack **will be announced after Waseda ID is provided(Sep. 15th)**.
 * After you have participated in the Academic Orientation on Sep.15th, please log in to "MyWaseda" (portal site) and obtain Waseda e-mail account. You will be asked to join Slack with your Waseda e-mail account.
 
+** https://join.slack.com/t/wbs-all/shared_invite/zt-w7el5t8k-La8eOF3HYCdphdHtSXJpEg ** is invitation link for WBS workspace(original one sent via email is expired.
+
 See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more information.
 
 ### Accessing to HBS course material
