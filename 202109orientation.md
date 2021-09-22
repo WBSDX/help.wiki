@@ -87,6 +87,7 @@ To participate events and lectures,following you must know how to operate follow
 * [How to join break out rooms](https://support.zoom.us/hc/en-us/articles/115005769646-Participating-in-breakout-rooms)
 * [How to change name during meeting](https://support.zoom.us/hc/en-us/articles/200941109-Participant-controls-in-a-meeting)
 * [How to raise hand during meeting](https://support.zoom.us/hc/en-us/articles/115001286183)
+* [Move between breakoutrooms](https://support.zoom.us/hc/en-us/articles/115005769646-Participating-in-breakout-rooms)
 
 **USE ZOOM ACCOUNT WITH WBS EMAIL ADRESS**
 Some of professors restrict access to their zoom meeting by email. They also take attendance automatically using zoom's function. Therefore, students must use their waseda email address for zoom account.
