@@ -4,7 +4,8 @@
 Social event is designed by WBS students and DX committee. It is to extend your social network in WBS and a good chance to talk with existing WBS students and faculty members in casual conversation. 
 
 ## Date and Time
-Sep. 22 at 6PM-7PM(After WBS orientation)
+Sep. 22 at 6:15PM- (After WBS [orientation](https://github.com/WBSDX/help/wiki/202109orientation))
+
 ### Timetable
 TBA
 
